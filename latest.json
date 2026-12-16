@@ -1,8 +1,8 @@
 
 {
-"versionCode": 3,
-"versionName": "1.2.1",
-"releaseNotes": "Chubby Board v1.2.1 - Redesigned iOS 26 Liquid Glass Dashboard, improved Light and Dark modes, dynamic app version display, automatic update improvements and bug fixes.",
-"apkUrl": "https://github.com/bhashithalankathilaka04-rgb/Chubby-Board-Releases/releases/download/v1.2.1/app-release.apk",
-"sha256": "d5b9d1ef2f48b61dbbbf0641490c38b4caefe7db0ba19df48161490c2dbd2e52"
+"versionCode": 4,
+"versionName": "1.2.2",
+"releaseNotes": "Chubby Board v1.2.2 - Security improvements, privacy enhancements, performance optimization, keyboard stability fixes and Google Play Store readiness improvements.",
+"apkUrl": "https://github.com/bhashithalankathilaka04-rgb/Chubby-Board-Releases/releases/download/v1.2.2/app-release.apk",
+"sha256": "8241a4ed18ae4bc63ad02542f64132aa71b8f9b0de149c1582c9acb2f059b769"
 }
